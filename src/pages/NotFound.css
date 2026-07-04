@@ -1,0 +1,20 @@
+.not-found {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.not-found-code {
+  font-size: 6rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.not-found-text {
+  margin: 1rem 0 2rem;
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+}
